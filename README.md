@@ -1,5 +1,5 @@
 # Mini issues tracking system
-This is a summary repository with the 3 parts of the system, it has:
+This is a summary repository with the 3 parts of the system. Also i share a [link video](https://drive.google.com/file/d/1Akv-cxs7taOlZ5AGhzsTos5m5MiC1Y8O/view?usp=sharing) with a short explanation.
 
 ## Database
 - SQL Server
