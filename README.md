@@ -1,7 +1,7 @@
 # Mini issues tracking system
 This is a summary repository with the 3 parts of the system, it has:
 
-## BD
+## Database
 - SQL Server
 - Share a script for create database, tables and insert data
 
